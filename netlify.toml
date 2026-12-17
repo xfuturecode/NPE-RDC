@@ -1,5 +1,5 @@
 [build]
-base = "/"
+base = "/asbl/"
 command = "pnpm run build"
 publish = "dist"
 
